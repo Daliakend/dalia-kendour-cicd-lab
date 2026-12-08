@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    container_name: dalia-kend-flask-web
+    ports:
+      - "5000:5000"
+    environment:
+      - STUDENT_NAME=Dalia kend
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+    container_name: Dalia-kend-redis
